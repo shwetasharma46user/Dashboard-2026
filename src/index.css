@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-everett: 'Everett', sans-serif;
+  --font-readex: 'Readex Pro', sans-serif;
+  --color-primary: #6425FE;
+  --color-secondary: #747bff;
+  --color-background: #2C2C2C;
+  --color-search: #A49F9F;
+  --color-search-bg: #F7F6F9;
+  --color-sidebar-bg: #EFE9FF;
+  --color-sidebar-text: #6425FE;
+  --color-sidebar-hover: #F7F6F9;
+  --color-text: #84828A;
+  --color-accent-green: #77B900;
+  --color-accent-red: #FF2F2F;
+  --color-accent-yellow: #FFD700;
+  --color-current-value: #838383;
+  --stock-text-black: #000000;
+  --stock-text-white: #FFFFFF;
+  --balance-text-bg: #C7FFA5;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-everett);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.readex-font {
+  font-family: var(--font-readex);
+}
